@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheat Sheet HTML</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="contenedor">
+    <aside class="menu">
+      <h2> Cheat Sheet</h2>
+      <nav>
+        <a href="#doctype">&lt;!DOCTYPE&gt;</a>
+        <a href="#html">&lt;html&gt;</a>
+        <a href="#head">&lt;head&gt;</a>
+        <a href="#body">&lt;body&gt;</a>
+        <a href="#title">&lt;title&gt;</a>
+        <a href="#p">&lt;p&gt;</a>
+        <a href="#header">&lt;header&gt;</a>
+        <a href="#nav">&lt;nav&gt;</a>
+        <a href="#main">&lt;main&gt;</a>
+        <a href="#aside">&lt;aside&gt;</a>
+        <a href="#footer">&lt;footer&gt;</a>
+        <a href="#h1">&lt;h1&gt; - &lt;h6&gt;</a>
+        <a href="#span">&lt;span&gt;</a>
+        <a href="#div">&lt;div&gt;</a>
+        <a href="#a">&lt;a&gt;</a>
+        <a href="#listas">&lt;ol&gt;, &lt;ul&gt;, &lt;dl&gt;</a>
+        <a href="#li">&lt;li&gt;, &lt;dt&gt;, &lt;dd&gt;</a>
+        <a href="#tabla">&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;</a>
+        <a href="#tabla2">&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</a>
+        <a href="#media">&lt;img&gt;, &lt;audio&gt;, &lt;video&gt;, &lt;source&gt;</a>
+        <a href="#form">&lt;form&gt;</a>
+        <a href="#input">&lt;input&gt;</a>
+        <a href="#select">&lt;select&gt;, &lt;option&gt;</a>
+        <a href="#textarea">&lt;textarea&gt;</a>
+        <a href="#label">&lt;label&gt;</a>
+      </nav>
+    </aside>
+
+    <!-- Pantalla tipo terminal -->
+    <main class="pantalla">
+      <div class="barra-terminal">
+        <span class="rojo"></span>
+        <span class="amarillo"></span>
+        <span class="verde"></span>
+      </div>
+
+
+      <section id="doctype"><pre>
+$ &lt;!DOCTYPE html&gt;
+Define el tipo de documento (HTML5).
+
+Ejemplo:
+&lt;!DOCTYPE html&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="html"><pre>
+$ &lt;html&gt;
+Es la raíz de todo documento HTML.
+
+Ejemplo:
+&lt;html lang="es"&gt;
+  ...
+&lt;/html&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="head"><pre>
+$ &lt;head&gt;
+Contiene metadatos, título, enlaces a CSS y scripts.
+
+Ejemplo:
+&lt;head&gt;
+  &lt;title&gt;Mi página&lt;/title&gt;
+  &lt;meta charset="UTF-8"&gt;
+&lt;/head&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="body"><pre>
+$ &lt;body&gt;
+Incluye todo el contenido visible en la página.
+
+Ejemplo:
+&lt;body&gt;
+  &lt;h1&gt;Hola Mundo&lt;/h1&gt;
+&lt;/body&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="title"><pre>
+$ &lt;title&gt;
+Muestra el título en la pestaña del navegador.
+
+Ejemplo:
+&lt;title&gt;Mi página web&lt;/title&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="p"><pre>
+$ &lt;p&gt;
+Define un párrafo de texto.
+
+Ejemplo:
+&lt;p&gt;Este es un párrafo.&lt;/p&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="header"><pre>
+$ &lt;header&gt;
+Sección de cabecera para un documento o bloque.
+
+Ejemplo:
+&lt;header&gt;
+  &lt;h1&gt;Mi sitio&lt;/h1&gt;
+&lt;/header&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="nav"><pre>
+$ &lt;nav&gt;
+Crea un bloque de navegación con enlaces.
+
+Ejemplo:
+&lt;nav&gt;
+  &lt;a href="index.html"&gt;Inicio&lt;/a&gt;
+  &lt;a href="contacto.html"&gt;Contacto&lt;/a&gt;
+&lt;/nav&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="main"><pre>
+$ &lt;main&gt;
+Contiene el contenido principal de la página.
+
+Ejemplo:
+&lt;main&gt;
+  &lt;p&gt;Este es el contenido principal.&lt;/p&gt;
+&lt;/main&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="aside"><pre>
+$ &lt;aside&gt;
+Sección lateral con información adicional.
+
+Ejemplo:
+&lt;aside&gt;
+  &lt;p&gt;Publicidad o enlaces.&lt;/p&gt;
+&lt;/aside&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="footer"><pre>
+$ &lt;footer&gt;
+Sección inferior de la página o bloque.
+
+Ejemplo:
+&lt;footer&gt;© 2025 Mi sitio&lt;/footer&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="h1"><pre>
+$ &lt;h1&gt; - &lt;h6&gt;
+Encabezados de distintos niveles de importancia.
+
+Ejemplo:
+&lt;h1&gt;Título principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="span"><pre>
+$ &lt;span&gt;
+Contenedor en línea para aplicar estilos a un texto.
+
+Ejemplo:
+&lt;p&gt;Texto &lt;span style="color:red"&gt;rojo&lt;/span&gt;&lt;/p&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="div"><pre>
+$ &lt;div&gt;
+Contenedor genérico de bloque.
+
+Ejemplo:
+&lt;div class="caja"&gt;Contenido&lt;/div&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="a"><pre>
+$ &lt;a&gt;
+Crea un hipervínculo.
+
+Ejemplo:
+&lt;a href="https://google.com"&gt;Ir a Google&lt;/a&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="listas"><pre>
+$ &lt;ol&gt; → Lista ordenada.
+$ &lt;ul&gt; → Lista desordenada.
+$ &lt;dl&gt; → Lista de definiciones.
+
+Ejemplo:
+&lt;ol&gt;
+  &lt;li&gt;Uno&lt;/li&gt;
+  &lt;li&gt;Dos&lt;/li&gt;
+&lt;/ol&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="li"><pre>
+$ &lt;li&gt; → Elemento de lista.
+$ &lt;dt&gt; → Término en una lista de definiciones.
+$ &lt;dd&gt; → Definición asociada.
+
+Ejemplo:
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;
+&lt;/dl&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="tabla"><pre>
+$ &lt;table&gt; → Tabla.
+$ &lt;tr&gt; → Fila.
+$ &lt;td&gt; → Celda.
+$ &lt;th&gt; → Encabezado.
+
+Ejemplo:
+&lt;table border="1"&gt;
+  &lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Edad&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;22&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="tabla2"><pre>
+$ &lt;thead&gt; → Encabezado de tabla.
+$ &lt;tbody&gt; → Cuerpo de tabla.
+$ &lt;tfoot&gt; → Pie de tabla.
+
+Ejemplo:
+&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;Columna&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Dato&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;
+  &lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;
+&lt;/table&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="media"><pre>
+$ &lt;img&gt; → Inserta una imagen.
+Ejemplo:
+&lt;img src="foto.jpg" alt="Descripción"&gt;
+
+$ &lt;audio&gt; → Reproduce audio.
+Ejemplo:
+&lt;audio controls&gt;
+  &lt;source src="musica.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+
+$ &lt;video&gt; → Reproduce video.
+Ejemplo:
+&lt;video controls width="300"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+
+$ &lt;source&gt; → Define fuentes multimedia.
+----------------------------------------
+</pre></section>
+
+      <section id="form"><pre>
+$ &lt;form&gt;
+Se utiliza para recopilar datos del usuario y enviarlos a un servidor.
+
+Atributos importantes:
+- action → URL de destino
+- method → GET o POST
+
+Ejemplo:
+&lt;form action="ruta/servidor" method="POST"&gt;
+  &lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+  &lt;input type="text" id="nombre" name="nombre"&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="input"><pre>
+$ &lt;input&gt;
+Crea un campo de entrada.
+
+Tipos: text, password, email, checkbox, radio...
+
+Ejemplo:
+&lt;input type="text" placeholder="Escribe tu nombre"&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="select"><pre>
+$ &lt;select&gt;
+Crea un menú desplegable con &lt;option&gt;.
+
+Ejemplo:
+&lt;select&gt;
+  &lt;option&gt;Opción 1&lt;/option&gt;
+  &lt;option&gt;Opción 2&lt;/option&gt;
+&lt;/select&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="textarea"><pre>
+$ &lt;textarea&gt;
+Área de texto multilínea.
+
+Ejemplo:
+&lt;textarea rows="4" cols="30"&gt;&lt;/textarea&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="label"><pre>
+$ &lt;label&gt;
+Etiqueta asociada a un input.
+
+Ejemplo:
+&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+&lt;input id="nombre" type="text"&gt;
+----------------------------------------
+</pre></section>
+
+      <section id="inicio"><pre>Selecciona una etiqueta en el menú para ver su explicación aquí...</pre></section>
+    </main>
+  </div>
+</body>
+</html>
